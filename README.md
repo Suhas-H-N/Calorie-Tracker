@@ -17,6 +17,7 @@ A lightweight, responsive browser app for tracking daily food, calories, and wat
 
 - Set a custom daily calorie goal. The default is **2,000 kcal**.
 - Follow progress in the summary and progress bar.
+- Build a consecutive-day goal streak by staying at or below the daily calorie goal.
 
 ### Water intake tracking
 
