@@ -141,6 +141,10 @@ select {
     margin-bottom: 22px;
 }
 
+.summary-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
 .summary-card {
     margin: 0;
     text-align: left;
